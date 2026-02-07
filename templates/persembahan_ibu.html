@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <title>Persembahan Untuk Ibu</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fff0f6;
+            color: #800000;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.3em;
+            max-width: 600px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+        img {
+            max-width: 400px;
+            margin-top: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(128,0,0,0.3);
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 30px;
+            background-color: #800000;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: background-color 0.3s ease;
+        }
+        a.button:hover {
+            background-color: #550000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Untuk Ibu Tercinta</h1>
+    <p>
+        Terima kasih atas kasih sayang, pengorbanan, dan doa tiada henti.<br />
+        Semoga kebahagiaan selalu menyertai langkah Ibu.<br />
+        Persembahan sederhana ini untuk Ibu, dari hati yang paling dalam.
+    </p>
+
+    <img src="{{ url_for('static', filename='ibu.png') }}" alt="Ibu Tercinta" />
+
+    <br />
+    <a href="/" class="button">Kembali ke Beranda</a>
+</body>
+</html>

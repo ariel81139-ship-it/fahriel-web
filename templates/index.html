@@ -1,0 +1,145 @@
+<!DOCTYPE html>                           <!-- ##1: Menentukan bahwa dokumen ini adalah file HTML5 -->
+<html lang="id">                          <!-- ##2: Bahasa utama halaman adalah Bahasa Indonesia -->
+<head>                                    <!-- ##3: Awal bagian head (pengaturan meta, title, css) -->
+  <meta charset="UTF-8">                  <!-- ##4: Set encoding karakter agar mendukung Unicode -->
+  <title>Fahriel Desvantara</title>      <!-- ##5: Judul halaman yang tampil di tab browser -->
+  <link rel="stylesheet" href="style.css"> <!-- ##6: Menghubungkan ke file CSS eksternal (jika ada) -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+  <style>                                 <!-- ##7: Awal CSS internal -->
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+    .header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      padding: 10px 20px;
+    }
+    .logo-left img {
+      height: 100px;       /* biar tinggi menyesuaikan proporsinya */
+      width: 200px;       /* atau lebar yang kamu mau */
+      object-fit: contain; /* atau cover tergantung preferensi */
+    }
+    }
+    .title-center {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+    }
+    .title-center h1 {
+      margin: 0;
+      font-size: 50px;
+    }
+    .info-kanan {
+      font-size: 15px;
+    }
+    nav {
+      background-color: blue
+      border-top: 1px solid #ccc;
+      border-bottom: 1px solid #ccc;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 10px 20px;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .hero {
+      background-image: url("{{ url_for('static', filename='FADES COMPANY.png') }}");  <!-- ##44: Memanggil gambar background dari folder static langsung
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+
+    .services {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      margin-bottom: 20px;
+    }
+
+  </style>                                <!-- ##67: Akhir dari CSS internal -->
+</head>                                   <!-- ##68: Akhir bagian head -->
+
+<body>                                    <!-- ##69: Awal dari konten tampilan halaman -->
+
+<header>                                  <!-- ##70: Awal header (judul, logo, info kontak) -->
+<header class="header-bar">
+  <div class="logo-left">                      <!-- ##71: Logo dan judul dalam div flex -->
+    <img src="{{ url_for('static', filename='fahril.jpg') }}" alt="Foto Fahriel">  <!-- ##72: Gambar dari folder static -->
+  </div>
+
+  <div class="title-center">
+    <h1 style="text-align: center;">Welcome to Fades Worksite</h1> <!-- ##73: Judul situs -->
+  </div>
+
+  <div class="info-kanan">              <!-- ##75: Kontak di sebelah kanan header -->
+    <p>TELP: 0370-654719</p>
+    <p>EMAIL: fadesworkhard@gmail.com</p>
+    <p>JAM KERJA: 07.30 - 16.30</p>
+  </div>
+
+</header>                                 <!-- ##80: Akhir header -->
+
+<nav>                                     <!-- ##81: Awal navbar menu -->
+  <ul>
+    <li><a href="#">BERANDA</a></li>
+    <li><a href="/profil">PROFIL</a></li> <!-- ← ini yang penting -->
+    <li><a href="/publikasi">PUBLIKASI</a></li>
+    <li><a href="/layanan">PELAYANAN PUBLIK</a></li>
+    <li><a href="/download">DOWNLOAD</a></li>
+    <li><a href="/galeri">GALERY</a></li>
+    <li><a href="/kontak">KONTAK</a></li>
+
+  </ul>
+</nav>                                    <!-- ##91: Akhir navbar -->
+
+<section class="hero">                    <!-- ##92: Bagian gambar banner utama -->
+  <div class="hero-text">                 <!-- ##93: Teks di atas banner -->
+    <h1>
+  </div>
+</section>                                <!-- ##97: Akhir banner -->
+
+<section class="services">                <!-- ##98: Layanan utama -->
+  <h2>LAYANAN YANG TERSEDIA?</h2>
+  <p>Beberapa layanan yang tersedia pada Dinas Perhubungan.</p>
+</section>                                <!-- ##101: Akhir layanan -->
+
+<main>                                    <!-- ##102: Awal konten utama tambahan -->
+  <p>Ini adalah website sederhana menggunakan Flask dan dihosting di PythonAnywhere. Klik tombol di bawah untuk mengenal lebih jauh tentang saya.</p>
+
+  <a href="/tentang" class="button">Tentang Saya</a> <!-- ##105: Tombol menuju halaman tentang -->
+  <a href="/persembahan-ibu" class="button" style="margin-left: 15px; background-color: #b22222;">
+    Persembahan untuk Ibu
+  </a>
+</main>                                   <!-- ##109: Akhir konten utama -->
+
+</body>                                   <!-- ##110: Akhir dari konten halaman -->
+</html>                                   <!-- ##111: Penutup dokumen HTML -->

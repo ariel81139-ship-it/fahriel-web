@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Profil Profesional - Fahriel Desvantara</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1, h2 {
+      color: #333;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .photo {
+      float: right;
+      width: 150px;
+      height: auto;
+      margin-left: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Fahriel Desvantara</h1>
+    <img src="{{ url_for('static', filename='fahril.jpg') }}" alt="Foto Profil" class="photo">
+
+    <div class="section">
+      <h2>Identitas Diri</h2>
+      <p><strong>Nama:</strong> Fahriel Desvantara</p>
+      <p><strong>Alamat:</strong> Pujut, Lombok Tengah, NTB, Indonesia</p>
+      <p><strong>Email:</strong> fahriel@gmail.com</p>
+      <p><strong>Telepon:</strong> +62 812 3456 7890</p>
+    </div>
+
+    <div class="section">
+      <h2>Pendidikan</h2>
+      <ul>
+        <li>D-IV Transportasi Darat - Politeknik Transportasi Darat Indonesia – STTD</li>
+        <li>SMA Negeri 1 Praya</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Pengalaman Kerja</h2>
+      <ul>
+        <li>Magang di Dinas Perhubungan Kabupaten Lombok Tengah (2024)</li>
+        <li>Asisten Peneliti Survei Lalu Lintas di Lombok Tengah (2023)</li>
+        <li>Koordinator Lapangan Proyek "Moda Bicara" Podcast Transportasi (2025)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Keahlian</h2>
+      <ul>
+        <li>Perencanaan dan Analisis Transportasi</li>
+        <li>Manajemen Lalu Lintas</li>
+        <li>Python (OpenCV, Flask), GIS, Microsoft Excel</li>
+        <li>Public Speaking dan Komunikasi Publik</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Bahasa</h2>
+      <ul>
+        <li>Bahasa Indonesia (Lancar)</li>
+        <li>Bahasa Inggris (Menengah)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Tujuan Karier</h2>
+      <p>Menjadi perancang sistem transportasi publik yang aman, efisien, dan ramah lingkungan untuk masyarakat Lombok dan Indonesia.</p>
+    </div>
+  </div>
+</body>
+</html>
